@@ -1,5 +1,5 @@
 Welcome to the wiki for The Twenty!
 
-- Monsters
+- [Monsters](https://github.com/tsmaster/thetwenty/wiki/Monsters)
 - Maps
 - Classes
